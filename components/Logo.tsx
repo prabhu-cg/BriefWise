@@ -1,4 +1,4 @@
-export function LogoMark({ className = "h-8 w-auto" }: { className?: string }) {
+export function LogoMark({ className = "h-8 w-8" }: { className?: string }) {
   return (
     <svg viewBox="0 0 156 128" fill="none" aria-hidden="true" className={className}>
       <path
